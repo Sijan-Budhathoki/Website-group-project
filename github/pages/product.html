@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="Author" content="watch - E -Commerence">
+    <meta name="Description" content="">
+    <title>Product</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <!--internal css-->
+    <style>
+        /*adding dimentions around the card*/
+        .product {
+            box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            text-align: center;
+            transform: translateY(-5%)
+        }
+
+        body {
+            width: 100%;
+            padding: 0;
+        }
+
+        /*setting inner portion of the card*/
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+
+        }
+
+
+        .product img {
+            /* adding effects to the product card*/
+
+            width: 100%;
+            border-top-right-radius: 20px;
+            border-top-left-radius: 20px;
+            object-fit: contain;
+        }
+
+        .product:hover img {
+            transform: scale(1.1);
+            filter: blur(15px);
+        }
+
+        .text {
+            position: absolute;
+            top: 40%;
+            font-size: 20px;
+            color: black;
+            font-weight: lighter;
+            opacity: 0;
+        }
+
+        .image-box:hover .text {
+            opacity: 1;
+        }
+
+
+        .product-detail {
+            /*adding details*/
+            margin-left: 50px;
+            text-align: center;
+            align-items: center;
+        }
+
+
+
+        .product-detail h2 {
+            font-size: 24px;
+        }
+
+        .btn-btn {
+            /*setting buttons and making them interactive*/
+            background-color: black;
+            color: aliceblue;
+            font-size: 15px;
+            padding: 10px 20px;
+            border-radius: none;
+            border-radius: 20px;
+            cursor: pointer;
+
+
+        }
+
+        .btn-btn:hover {
+            background-color: slategrey;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--start of header  -->
+    <header>
+        <div class="logo">
+
+            <img src="../image/logo.jpg" alt="" width="100%" height="100%">
+        </div>
+        <div id="clock" style="font-size: 20px; margin-top: 10px; color:white"></div>
+        <script src="../JavaScript/script.js"></script>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="#" class="active">Product page</a></li>
+                <li><a href="./blog.html">Blog page</a></li>
+                <li><a href="./researchpage.html">Research Section</a></li>
+                <li><a href="./about.html">About us</a></li>
+            </ul>
+        </nav>
+    </header><!--end of header-->
+    <main>
+        <!--start of productsa-->
+        <div class="main-container">
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Vintage.html">
+                        <img src="../image/vintage watch.avif" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                    </div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Vintage</h3>
+                    <p>$1500</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+                </div>
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Rold.html">
+                        <img src="../image/watch 1.avif" alt="watch" height="300" />
+                        <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Rold</h3>
+                    <p>$1450</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+
+
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Quartz.html">
+                        <img src="../image/quartz.avif" alt="watch" height="300" />
+                        <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Quartz</h3>
+                    <p>$1300</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="C17ultra.html">
+                        <img src="../image/watch 1.avif" alt="watch" height="300" />
+                        <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>C17 Ultra</h3>
+                    <p>$1200</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="c17 Dark.html">
+                        <img src="../image/c17 dark.avif" alt="watch" height="300" />
+                        <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>C17 dark</h3>
+                    <p>$150</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="V1Fem.html">
+                        <img src="../image/v1 fem 2.avif" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with our experienced craftsman.
+                    </div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>V1 Fem</h3>
+                    <p>$300</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="FemUltra.html">
+                        <img src="../image/fem ultra.avif" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather.</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Fem Ultra</h3>
+                    <p>$250</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="TechnoSpark.html">
+                        <img src="../image/techno spark.avif" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with love.</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Techno Spark</h3>
+                    <p><strike style="color: crimson;"> $1500 </strike>$500</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Techno.html">
+                        <img src="../image/techno.jpg" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with love.</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Techno</h3>
+                    <p>$300</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="QuaetzC1.html">
+                        <img src="../image/Quartz c1.webp" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with love .</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Quartz C1</h3>
+                    <p><STRIKE style="color: crimson;">$1500</STRIKE>$100</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Quartzcc.html">
+                        <img src="../image/quartz cc.webp" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with love .</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Quartz CC</h3>
+                    <p><strike style="color: crimson;">$200</strike>$100</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="fa fa  star">&#9734;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+            <div class="product">
+                <div class=" image-box">
+                    <a href="Quartzc2lite.html">
+                        <img src="../image/quartz c2lite.webp" alt="watch" height="300" />
+                    </a>
+                    <div class="text">Made with premium titanium and leather crafted with love.</div>
+                </div>
+
+
+                <div class="product-detail">
+                    <h3>Quartz C2 Lite</h3>
+                    <p>$150</p>
+
+                    <div class="star-rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="fa fa  star">&#9733;</span>
+                        <span class="fa fa star">&#9734;</span>
+
+                    </div>
+                    <button class="btn-btn">Add</button>
+
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+    </main>
+    <br><br><br><br>
+
+
+    <!--end of about us-->
+    <footer>
+    <div class="foot">
+        <div class="panel">
+            <h1 style="color: goldenrod;">About </h1>
+            <ul>
+                <li><a href="./about.html">About us</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+            </ul>
+        </div>
+        <div class="Contact ">
+            <h2 style="color: goldenrod;">Contact us</h2>
+            <ul>
+                <li>9814847651</li>
+                <li>Visit us : Kathmandu,Bhaisepati</li>
+                <li>luckymikrani2@gmail.com</li>
+            </ul>
+
+        </div>
+        <div class="coming">
+            <h2 style="color: goldenrod;">Mobile app coming soon</h2>
+            <ul>
+                <li>#Stay tunned</li>
+
+            </ul>
+
+        </div>
+    </div>
+
+    </footer>
+
+</body>
+
+</html>

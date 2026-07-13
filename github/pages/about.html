@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="Author" content="watch - E -Commerence">
+    <meta name="Description" content="">
+    <title>About Us</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <!--internal css-->
+    <style>
+        .about {
+            height: 500px;
+            background-image: linear-gradient(rgba(73, 19, 1, 0.5), rgba(0, 0, 0, 0.6)), url("../image/b3.jpg ");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 2px 32px 41px 0px rgba(0, 0, 0, 0.35);
+            border-bottom-right-radius: 200px
+        }
+
+        header {
+            width: 100%;
+            background: #000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px;
+        }
+
+        header .logo {
+            width: 50px;
+            height: 50px;
+        }
+
+        header .logo img {
+            border-radius: 20px;
+        }
+
+        header nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        header ul a {
+            color: white;
+            margin: 20px;
+            font-size: 18px;
+            text-decoration: none;
+
+        }
+
+        header .active {
+            color: goldenrod;
+        }
+
+        .about-text {
+
+            padding: 5% 10%;
+            text-align: center;
+
+        }
+
+        .about-text h1 {
+            color: rgb(255, 255, 255);
+            font-size: 80px;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        .about-text h5 {
+            color: goldenrod;
+            font-size: 25px;
+            text-transform: capitalize;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        span {
+            color: wheat;
+        }
+
+        .about-text p {
+            color: white;
+            letter-spacing: 1px;
+            line-height: 28px;
+            font-size: 18px;
+            margin-bottom: 45px;
+        }
+
+        button:hover {
+            background: transparent;
+            border: 2px solid #f9004d;
+            cursor: pointer;
+        }
+
+        .team {
+            text-align: center;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        hr {
+            background-color: #f9004d;
+            border: 0px;
+            margin-top: 80px;
+            margin-bottom: 80px;
+            height: 4px;
+            width: 100%;
+        }
+
+        .member1 img {
+            width: 250px;
+            height: 300px;
+            border-radius: 5%;
+            gap: 32px;
+            justify-content: center;
+            padding: 4px;
+        }
+
+        .member3 img {
+            width: 250px;
+            height: 300px;
+            border-radius: 5%;
+            gap: 32px;
+            justify-content: center;
+            padding: 4px;
+        }
+
+        .member4 img {
+            width: 250px;
+            height: 300px;
+            border-radius: 5%;
+            gap: 32px;
+            justify-content: center;
+            padding: 4px;
+        }
+
+        .member5 img {
+            width: 250px;
+            height: 300px;
+            border-radius: 5%;
+            gap: 32px;
+            justify-content: center;
+            padding: 4px;
+        }
+
+        img:hover {
+            background: transparent;
+            border: 2px solid #f9004d;
+            cursor: pointer;
+            box-shadow: 100px;
+            margin: 0px;
+            transform: scale(.9);
+        }
+
+        .member1 button {
+            background: white;
+            color: #f9004d;
+            text-decoration: solid;
+            border: 0px solid transparent;
+            font-weight: bold;
+            padding: 13px 75px;
+            border-radius: 15px;
+            transition: .4;
+            display: block;
+            margin: auto;
+        }
+
+        .member2 img {
+            width: 250px;
+            height: 300px;
+            border-radius: 5%;
+            gap: 32px;
+            justify-content: center;
+            padding: 4px;
+        }
+
+        .member2 button {
+            background: white;
+            color: #f9004d;
+            text-decoration: solid;
+            border: 0px solid transparent;
+            font-weight: bold;
+            padding: 13px 75px;
+            border-radius: 15px;
+            transition: .4;
+            display: block;
+            margin: auto;
+        }
+
+        .members {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            padding: 30px;
+        }
+
+        .member3 button {
+            background: white;
+            color: #f9004d;
+            text-decoration: solid;
+            border: 0px solid transparent;
+            font-weight: bold;
+            padding: 13px 75px;
+            border-radius: 15px;
+            transition: .4;
+            display: block;
+            margin: auto;
+        }
+
+        .member4 button {
+            background: white;
+            color: #f9004d;
+            text-decoration: solid;
+            border: 0px solid transparent;
+            font-weight: bold;
+            padding: 13px 75px;
+            border-radius: 15px;
+            transition: .4;
+            display: block;
+            margin: auto;
+        }
+
+        .member5 button {
+            background: white;
+            color: #f9004d;
+            text-decoration: solid;
+            border: 0px solid transparent;
+            font-weight: bold;
+            padding: 13px 75px;
+            border-radius: 15px;
+            transition: .4;
+            display: block;
+            margin: auto;
+        }
+
+        button:hover {
+            background: transparent;
+            background-color: antiquewhite;
+            border: 2px solid #000;
+            cursor: pointer;
+            transform: scale(1.1);
+        }
+
+        .foot {
+            width: 100%;
+            height: 200px;
+            color: white;
+            background-color: black;
+            /* Or any color you like */
+            display: flex;
+            padding: 50px;
+            justify-content: space-between;
+        }
+
+
+        .foot ul {
+            list-style-type: none;
+            line-height: 30px;
+            padding: 0;
+        }
+
+        .foot a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--start of header  -->
+    <header>
+        <div class="logo">
+            <img src="../image/logo.jpg" alt="" width="100%" height="100%">
+        </div>
+        <div id="clock" style="font-size: 20px; margin-top: 10px; color:white"></div>
+        <script src="../JavaScript/script.js"></script>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./product.html">Product page</a></li>
+                <li><a href="./blog.html">Blog page</a></li>
+                <li><a href="./researchpage.html">Research Section</a></li>
+                <li><a href="#" class="active">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="about">
+        <div class="main">
+            <div class="about-text">
+                <h1>About Us</h1>
+                <h5>Ozzo<span> Watches</span></h5>
+                <p>This is a website for watch.This website offers you the best watch which are reliable and iconic.
+                    Our watch is reliable and durable because we use best materials and cutting edge technologies.
+                    Their are different variety of watch that you can find here.
+                </p>
+            </div>
+        </div>
+    </section>
+    <br><br>
+
+    <div class="team" style="margin: 40px 0;">
+        <h2 style="font-size: xxx-large;">Our Team</h2>
+        <p>Our team is made up of talented and dedicated individuals who are passionate about what they do.</p>
+        <p>From our engineers and designers to our sales and customer service reps,</p>
+        <p>every member of our team plays a crucial role in our success.</p>
+    </div>
+    <div class="container">
+        <h2 class="title" style="background-color: antiquewhite; padding: 15px;">Our Team Members</h2>
+    </div>
+    <div class="members">
+        <div class="member1">
+            <img src="../image/_DSC3110.JPG" alt="Md Faiz Mikrani">
+            <h3>
+                <a href="../cv/faiz_cv.html"> <button type="button">
+                        Md Faiz Mikrani
+                    </button></a>
+            </h3>
+        </div>
+        <div class="member2">
+            <img src="../image/Dibshana Paudel.jpg" alt="Dibshana paudel">
+            <h3>
+                <a href="../cv/dibshana_cv.html"><button type="button">Dibshana Paudel</button></a>
+            </h3>
+        </div>
+        <div class="member3">
+            <img src="../image/Sijan Budhathoki.jpg" alt="Sijan Budhathoki">
+            <h3>
+                <a href="../cv/sijan_cv.html"> <button type="button">
+                        Sijan Budhathoki
+                    </button></a>
+            </h3>
+        </div>
+        <div class="member4">
+            <img src="../image/Smriti BC.jpg" alt="Smriti BC">
+            <h3>
+                <a href="../cv/smriti_cv.html"><button type="button">Smriti Bc</button></a>
+            </h3>
+        </div>
+        <div class="member5">
+            <img src="../image/Aaditya sharma.jpg" alt="Aaditya Sharma">
+            <h3>
+                <a href="../cv/aaditya_cv.html"><button type="button">Aaditya Sharma</button></a>
+            </h3>
+        </div>
+    </div>
+    <H2 style="text-decoration: solid;color: black;  text-align: center;">Contact Us</H2>
+    <div class="form">
+        <div id="formAlert" style="color: red; display: none; margin-bottom: 10px;"></div>
+        <!--used to collect user input in a website form application like collecting user input-->
+        <form name="messageForm">
+            <label>First Name: </label>
+            <input type="text" name="fname">
+            <br><br>
+            <label>Middle Name: </label>
+            <input type="text" name="Mname">
+            <br><br>
+            <label>Last Name: </label>
+            <input type="text" name="lname">
+            <br><br>
+            <label>Email: </label>
+            <input type="text" name="Email">
+            <br><br>
+            <label>Contact no : </label>
+            <input type="text" name="Contact">
+            <br><br>
+            <label>Gender: </label>
+            <input type="radio" name="genderDetails" value="male" checked>Male
+            <input type="radio" name="genderDetails" value="female">Female
+            <br><br>
+            <label>Message:</label>
+            <br>
+            <textarea rows="4" cols="25" name="message" placeholder="Enter your message"></textarea>
+            <br><br>
+            <input class="hero" type="submit" value="Submit Button" style="text-decoration: solid; color: black;">
+        </form>
+    </div>
+    
+    <script type="text/javascript">
+    
+    document.addEventListener("DOMContentLoaded", () => {
+    const form = document.querySelector("form[name='messageForm']");
+    const alertBox = document.getElementById("formAlert");
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        let email = form["Email"].value.trim();
+        let contact = form["Contact"].value.trim();
+        let messages = [];
+
+        if (!email) {
+            messages.push("Email must be filled.");
+        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            messages.push("Invalid email format.");
+        }
+
+        if (!contact) {
+            messages.push("Contact number must be filled.");
+        } else if (contact.length < 10 || isNaN(contact)) {
+            messages.push("Contact number must be at least 10 digits.");
+        }
+
+        alertBox.innerHTML = messages.join("<br>");
+        alertBox.style.display = messages.length > 0 ? "block" : "none";
+        
+        if (messages.length === 0) {
+            alert("Thank you for your submission!");
+            form.submit();
+        }
+    });
+});
+
+    </script>
+    
+
+</body>
+
+</html>
+</div>
+</div>
+<!--start of footer-->
+<footer>
+    <div class="foot">
+        <div class="panel">
+            <h1 style="color: goldenrod;">About </h1>
+            <ul>
+                <li><a href="./about.html">About us</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+            </ul>
+        </div>
+        <div class="Contact ">
+            <h2 style="color: goldenrod;">Contact us</h2>
+            <ul>
+                <li>9814847651</li>
+                <li>Visit us : Kathmandu,Bhaisepati</li>
+                <li>luckymikrani2@gmail.com</li>
+            </ul>
+        </div>
+        <div class="coming">
+            <h2 style="color: goldenrod;">Mobile app coming soon</h2>
+            <ul>
+                <li>#Stay tunned</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<!--end of about us-->
+</body>
+
+</html>

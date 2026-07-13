@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta name="Author" content="watch - E -Commerence">
+   <meta name="Description" content="">
+   <title>Ozzo Watches | Aaditya Sharma CV</title>
+   <link rel="stylesheet" href="../css/style.css">
+   <!-----internal CSS for the entire resume--------->
+   <style>
+  body
+  {
+  background: white;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+  }
+  .container{
+  position:relative;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 1000px;
+  margin-left: 25%;
+  margin-top: 75px;
+  background: white;
+  display: flex;
+  flex-direction: row;
+  box-shadow: 0 35px 55px rgba(0, 0, 0, 0.1);
+  
+  }
+  .container .left_side{
+  position: relative;
+  background: rgba(155, 73, 73, 0.47);
+  padding: 40px;
+  width: 800px;
+  
+  }
+  .profiletext{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  .profiletext .imgbox{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  }
+  .profiletext .imgbox img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  }
+  /* css for my name */
+  .profiletext h2{
+  color: white;
+  font-size: 25px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.4em;
+  }
+  /* css for student */
+  .profiletext h2 span{
+  font-size: 20px;
+  }
+  .contactinfo{
+  padding-top: 40px;
+  }
+  .title{
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  }
+  .contactinfo ul{
+  position: relative;
+  }
+  .contactinfo ul li{
+  position: relative;
+  list-style: none;
+  margin: 10px 0;
+  cursor: pointer;
+  }
+  .contactinfo ul li span{
+  color: lightgrey;
+  }
+  .contactinfo ul li span:hover{
+  color: lightblue;
+  }
+  .contactinfo.education li{
+  margin-bottom: 15px;
+  }
+  .contactinfo.education h5{
+  color: brown;
+  }
+  .contactinfo.education h4{
+  color: grey;
+  }
+  .contactinfo.language .percent{
+  position: relative;
+  width: 100%;
+  height: 6px;
+  background: black;
+  display: block;
+  margin-top: 5px;
+  }
+  .contactinfo.language .percent div{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: green;
+  }
+  .container .right_side{
+  position: relative;
+  background: wheat;
+  padding: 40px;
+  }
+  .about{
+  margin-bottom: 50px;
+  }
+  .title2{
+  color: rgb(41, 41, 86);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  }
+  .container p{
+     
+  color: rgb(49, 49, 49);
+  }
+  /* css for professional skills */
+  .about .box{
+  display: flex;
+  flex-direction: row;
+  margin: 20px; 
+  }
+  .about .box .text h4{
+  text-transform: uppercase;
+  color: lightblue;
+  font-size: 16px;
+  }
+  .skills .box{
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left; 
+  }
+  .skills .box h4{
+  text-transform: uppercase;
+  color: gray;
+  }
+  .skills .box .percent{
+  position: relative;
+  width: 100%;
+  height: 10px;
+  background: white;
+  flex: 10px;
+  }
+  .skills .box .percent div{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: grey;
+  }
+  .interest ul{
+     display: flex;
+     flex-direction: row;
+  }
+  .interest ul li{
+  list-style: none;
+  color: rgb(57, 57, 57);
+  margin: 20px;
+  }
+  </style>
+</head>
+
+<body>
+   <!--start of header  -->
+   <header>
+      <div class="logo">
+         <img src="../image/logo.jpg" alt="" width="100%" height="100%">
+      </div>
+      <div id="clock" style="font-size: 20px; margin-top: 10px; color:white"></div>
+        <script src="../JavaScript/script.js"></script>
+
+      <nav>
+         <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/product.html" class="active">Product Page</a></li>
+            <li><a href="../pages/blog.html">Blog Page</a></li>
+            <li><a href="../pages/researchpage.html">Research Section</a></li>
+            <li><a href="../pages/about.html">About us</a></li>
+         </ul>
+      </nav>
+   </header>
+
+
+
+
+
+   <div class="container">
+      <div class="left_side">
+         <div class="profiletext">
+            <div class="imgbox">
+               <img src="/image/Sijan Budhathoki.jpg">
+            </div>
+            <h2>Sijan Budhathoki<br><span>Student</span></h2>
+         </div>
+         <!-----creating a class to show contact info---->
+         <div class="contactinfo">
+            <h3 class="title">contact Info</h3>
+            <ul>
+               <li>
+                  <span class="text">+977 9842352462</span>
+               </li>
+               <li>
+                  <span class="text">09sijanbudhathoki@gmail.com</span>
+               </li>
+               <li>
+                  <span class="text">www.admin.com</span>
+               </li>
+               <li>
+                  <span class="text">www.linkedin.com/Sijan</span>
+               </li>
+               <li>
+                  <span class="text">Purano Naikap, Kathmandu, Nepal</span>
+               </li>
+            </ul>
+         </div>
+         <!----info about the education gained and will again---->
+         <div class="contactinfo education">
+            <h3 class="title">Education</h3>
+            <ul>
+               <li>
+                  <h5>2025 - present</h5>
+                  <h4>Bsc(hons.) Networking & IT Security</h4>
+                  <h4>Islington College</h4>
+               </li>
+               <li>
+                  <h5>2020 - 2022</h5>
+                  <h4>+2 Science</h4>
+                  <h4>Triton international college</h4>
+               </li>
+               <li>
+                  <h5>2008 - 2020</h5>
+                  <h4>Nursery - 10</h4>
+                  <h4>Shree K. S. H. S. Secondary school</h4>
+               </li>
+            </ul>
+         </div>
+         <!-------creating language section and showing sorts of languages i can speak and understand----->
+         <div class="contactinfo language">
+            <h3 class="title">Languages</h3>
+            <ul>
+               <li>
+                  <span class="text">English</span>
+                  <span class="percent">
+                     <div style="width: 80%;"></div>
+                  </span>
+               </li>
+               <li>
+                  <span class="text">Nepali</span>
+                  <span class="percent">
+                     <div style="width: 90%;"></div>
+                  </span>
+               </li>
+               <li>
+                  <span class="text">Hindi</span>
+                  <span class="percent">
+                     <div style="width: 40%;"></div>
+                  </span>
+               </li>
+            </ul>
+         </div>
+      </div>
+      <!------a right side container to let know more by providing description and skills that is known------>
+      <div class="right_side">
+         <div class="about">
+            <h2 clacc="title2">Profile</h2>
+            <p>Very punctual and keen individual with critical thinking capacity. have the capability to visualise
+               things differently.have excellent communicating skills along with mindfulness. Have exceptional knowledge
+               about art and culture.
+               <br>In present days pursuing studies at islington college for IT Security and Networking. Thank you
+            </p>
+         </div>
+         <div class="about skills">
+            <h2 clacc="title2">Professional Skills</h2>
+            <div class="box">
+               <h4>Html</h4>
+               <div class="percent">
+                  <div style="width: 55%;"></div>
+               </div>
+            </div>
+            <div class="box">
+               <h4>CSS</h4>
+               <div class="percent">
+                  <div style="width: 60%;"></div>
+               </div>
+            </div>
+            <div class="box">
+               <h4>Javascript</h4>
+               <div class="percent">
+                  <div style="width: 40%;"></div>
+               </div>
+            </div>
+         </div>
+         <!-----secction to show things i'm interested to------->
+         <div class="about interest">
+            <h2 class="title2">Interest</h2>
+            <ul>
+               <li>Gaming</li>
+               <li>Swimming</li>
+               <li>painting</li>
+               <li>Hiking</li>
+            </ul>
+         </div>
+      </div>
+   </div>
+
+   <!--start of footer-->
+
+   <footer>
+      <div class="foot">
+         <div class="panel">
+            <h1 style="color:goldenrod;">About </h1>
+            <ul>
+               <li><a href="../pages/about.html">About us</a></li>
+               <li><a href="../pages/blog.html">Blog</a></li>
+            </ul>
+         </div>
+         <div class="Contact ">
+            <h2 style="color: goldenrod;">Contact us</h2>
+            <ul>
+               <li>9814847651</li>
+               <li>Visit us : Kathmandu,Bhaisepati</li>
+               <li>luckymikrani2@gmail.com</li>
+            </ul>
+
+         </div>
+         <div class="coming">
+            <h2 style="color: goldenrod;">Mobile app coming soon</h2>
+            <ul>
+               <li>#Stay tunned</li>
+
+            </ul>
+
+         </div>
+      </div>
+
+   </footer>
+   <!--end of footer-->
+
+</body>

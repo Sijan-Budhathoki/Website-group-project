@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    transition: 0.5s !important;
+}
+
+
+/* header */
+header{
+    width: 100%;
+    background: #000;
+    display: flex;  /* is used to create a flex container which allow to be arranged in a flexible layout*/
+    justify-content: space-between;   /* used to align and distribute*/
+    align-items: center; /*cross axis*/
+    padding: 10px 50px; /*vertical or horizontal*/
+}
+
+
+header .logo{
+    width: 50px;
+    height: 50px;
+}
+
+header .logo img{
+    border-radius: 20px;
+}
+
+header nav ul {
+display: flex;
+list-style: none;  /* used to remove the default list*/
+}
+
+header ul a{
+    color: white;
+    margin: 20px;
+    font-size: 18px;
+    text-decoration: none;  /* underline removed grna ko lagi*/
+
+}
+
+header .active{
+    color: goldenrod;
+}
+
+
+/*  Banner */
+
+#banner{
+    width: 100%;
+    height:800px ;
+    background:linear-gradient(to right, rgba(0,0,0,0.7),rgba(6, 31, 135, 0.6)), url("../image/b2.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 1px;
+}
+
+#banner .banner-text{
+    width: 45%;
+    margin: 12% 10%;
+}
+.banner-text h2{
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 40px;
+    margin-bottom: 10px;
+    color:goldenrod !important;
+}
+
+.banner-text p{
+    color:rgb(233, 225, 225) ;
+    margin-bottom:20px ;
+}
+
+.banner-text a{
+    text-decoration: none;
+    background: rgb(200, 200, 199,0.9);
+    padding: 10px 20px ;
+    border-radius: 5px;
+    color: black;
+    margin-top: 20px;
+}
+
+.banner-text a:hover{
+        background: goldenrod;
+        color: white;
+}
+
+
+/* Products */
+
+#products{
+    width: 90%;
+    margin: 50px auto;
+   
+}
+
+#products h2{
+    text-align: center;  /*cross axis*/
+    color:goldenrod ;
+}
+
+#products .allproducts{
+    margin: 20px 0;
+    display: flex;  /* is used to create a flex container which allow to be arranged in a flexible layout*/
+    justify-content: center;  /* allow item along the main axis hor or ver*/
+   
+}
+
+#products .allproducts .product{
+    width: 280px;
+    height: 320px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    padding: 10px;
+    text-align: center;
+    margin: 0 30px;  /*top or bottom*/
+    
+    
+}
+#products .allproducts .product .image{
+    overflow: hidden;
+    border-radius: 10px;
+    height: 200px;
+    margin-bottom: 10px;
+
+}
+
+
+#products .allproducts .product img:hover{
+    transform: scale(1.3);
+}
+
+#products .allproducts .product .img-details p{
+    margin-bottom: 20px;
+}
+
+#products .allproducts .product .img-details a{
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    text-decoration: none; /* kunai element lai remove grna ko lagi use garincha such as line*/
+
+
+}
+#products .allproducts .product .img-details a:hover{
+ background: goldenrod;
+ color: white
+
+}
+
+
+/*blog */
+
+
+.Blog{
+    width: 100%;
+    height: 90vh;
+    position: relative;  /* document flow & takes of space but adjust grna milcha*/
+    
+}
+
+
+.Blog .blogvid {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    position: relative;
+    z-index: -1;  /* kunai poni element ma below values greater than or equal to 0*/
+    overflow: hidden;
+    
+}
+
+
+
+.Blog .text{
+    position: absolute;  /* yesko  element ko position najik gayarw ancestor value like fixed or sticky*/
+    bottom: 40%;
+    left: 15%;
+    z-index:1 ;
+    width: 70%;
+    color:gray;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+ 
+}
+
+.Research{
+    width: 100%;
+    margin: 50px 0;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+   }
+
+.Research .image{
+ width: 40%;
+ overflow: hidden;
+ border-radius: 20px;
+} 
+.Research .image img{
+    border-radius: 20px;
+    transition: 1s !important;
+}
+
+.Research .image:hover img{
+    transform: scale(1.5);
+}
+.Research .text{
+    width: 40%;
+    color: grey;
+    line-height: 30px; /* exact space between two consecutive line of text*/
+    padding: 10px;
+    text-align: justify;  /*used to distribute the text content*/
+}
+
+.Research .text p{
+    margin-bottom: 30px;
+}
+
+.Research .text a{
+    background: goldenrod;
+    text-decoration: none;
+    padding: 10px 20px;  /* top or bottom 2nd one left or right*/
+    border-radius: 5px;
+    color: white;
+}
+
+.Research .text a:hover{
+    background: #000;
+}
+
+.foot{
+    width: 100%;
+    height: 200px;
+    color:white;
+    background-color:black; /* Or any color you like */
+    display: flex;
+    padding: 50px;
+    justify-content: space-between;
+}
+
+
+.foot ul{
+    list-style-type: none;
+    line-height: 30px;
+    padding: 0;
+}
+
+.foot a{
+    color:white;
+}
+
+
+
+.form {
+    width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    margin: auto;
+    text-align: center;
+}
+
+.form label {
+    font-weight: bold;
+    display: block;
+    margin: 5px 0;
+}
+
+.form input, 
+.form textarea {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form textarea {
+    height: 80px;
+ 
+}
+
+.form .hero:hover{
+        background: goldenrod;
+        color: white;
+}
